@@ -1,0 +1,21 @@
+=== BATTLESHIP BENCHMARK RESULT ===
+model:            claude-sonnet-4-6
+run:              v3
+seed:             42
+depth:            4
+depth_4_version:  4.2
+rule:             v2
+games:            30
+won:              13 / 30
+lost_by_score:    0 / 30
+lost_by_ammo:     17 / 30
+mean_score:       205.93
+mean_missiles:    40.50
+mean_hit_rate:    35.64
+mean_mines_hit:   0.67
+mean_ships_sunk:  3.80
+mean_spreads:     2.23
+mean_ammo_lost:   37.03
+mean_turns:       80.40
+score:            6178
+===

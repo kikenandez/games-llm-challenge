@@ -1,0 +1,20 @@
+=== BATTLESHIP BENCHMARK RESULT ===
+model:            Codex
+run:              v1
+seed:             42
+depth:            3
+rule:             v2
+games:            30
+won:              29 / 30
+lost_by_score:    0 / 30
+lost_by_ammo:     1 / 30
+mean_score:       245.00
+mean_missiles:    33.20
+mean_hit_rate:    46.97
+mean_mines_hit:   0.73
+mean_ships_sunk:  4.27
+mean_spreads:     2.20
+mean_ammo_lost:   25.27
+mean_turns:       66.10
+score:            7350
+===

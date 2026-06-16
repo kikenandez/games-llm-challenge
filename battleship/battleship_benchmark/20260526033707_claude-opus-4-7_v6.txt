@@ -1,0 +1,20 @@
+=== BATTLESHIP BENCHMARK RESULT ===
+model:            claude-opus-4-7
+run:              v6
+seed:             42
+depth:            3
+rule:             v2
+games:            30
+won:              28 / 30
+lost_by_score:    0 / 30
+lost_by_ammo:     2 / 30
+mean_score:       235.40
+mean_missiles:    31.23
+mean_hit_rate:    50.18
+mean_mines_hit:   0.60
+mean_ships_sunk:  4.17
+mean_spreads:     2.27
+mean_ammo_lost:   26.40
+mean_turns:       62.13
+score:            7062
+===

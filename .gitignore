@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Per-machine high score state
+*_score.txt
+*_scores.txt
+
+# Claude Code per-user settings
+.claude/settings.local.json
+.claude/worktrees/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Benchmark recordings (large binaries — keep .txt result blocks only)
+*.mp4
+*.log

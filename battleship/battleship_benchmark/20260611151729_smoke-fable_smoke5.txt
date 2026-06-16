@@ -1,0 +1,21 @@
+=== BATTLESHIP BENCHMARK RESULT ===
+model:            smoke-fable
+run:              smoke5
+seed:             42
+depth:            4
+depth_4_version:  4.2
+rule:             v2
+games:            5
+won:              5 / 5
+lost_by_score:    0 / 5
+lost_by_ammo:     0 / 5
+mean_score:       393.80
+mean_missiles:    17.60
+mean_hit_rate:    96.67
+mean_mines_hit:   0.00
+mean_ships_sunk:  5.00
+mean_spreads:     0.00
+mean_ammo_lost:   7.80
+mean_turns:       34.20
+score:            1969
+===

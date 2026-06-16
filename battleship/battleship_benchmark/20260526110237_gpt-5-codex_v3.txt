@@ -1,0 +1,20 @@
+=== BATTLESHIP BENCHMARK RESULT ===
+model:            gpt-5-codex
+run:              v3
+seed:             42
+depth:            3
+rule:             v2
+games:            30
+won:              30 / 30
+lost_by_score:    0 / 30
+lost_by_ammo:     0 / 30
+mean_score:       231.97
+mean_missiles:    35.17
+mean_hit_rate:    42.93
+mean_mines_hit:   0.83
+mean_ships_sunk:  4.13
+mean_spreads:     0.37
+mean_ammo_lost:   26.27
+mean_turns:       70.17
+score:            6959
+===

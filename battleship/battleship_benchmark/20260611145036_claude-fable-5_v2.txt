@@ -1,0 +1,21 @@
+=== BATTLESHIP BENCHMARK RESULT ===
+model:            claude-fable-5
+run:              v2
+seed:             42
+depth:            4
+depth_4_version:  4.2
+rule:             v2
+games:            30
+won:              15 / 30
+lost_by_score:    0 / 30
+lost_by_ammo:     15 / 30
+mean_score:       205.67
+mean_missiles:    37.70
+mean_hit_rate:    38.55
+mean_mines_hit:   1.17
+mean_ships_sunk:  3.83
+mean_spreads:     2.60
+mean_ammo_lost:   37.90
+mean_turns:       75.63
+score:            6170
+===

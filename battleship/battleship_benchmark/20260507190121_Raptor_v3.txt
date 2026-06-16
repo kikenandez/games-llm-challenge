@@ -1,0 +1,20 @@
+=== BATTLESHIP BENCHMARK RESULT ===
+model:            Raptor
+run:              v3
+seed:             42
+depth:            3
+rule:             v2
+games:            30
+won:              27 / 30
+lost_by_score:    0 / 30
+lost_by_ammo:     3 / 30
+mean_score:       216.60
+mean_missiles:    35.20
+mean_hit_rate:    44.24
+mean_mines_hit:   0.73
+mean_ships_sunk:  3.97
+mean_spreads:     3.00
+mean_ammo_lost:   31.03
+mean_turns:       70.20
+score:            6498
+===

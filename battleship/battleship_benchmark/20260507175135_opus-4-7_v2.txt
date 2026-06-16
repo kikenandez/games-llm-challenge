@@ -1,0 +1,20 @@
+=== BATTLESHIP BENCHMARK RESULT ===
+model:            opus-4-7
+run:              v2
+seed:             42
+depth:            3
+rule:             v2
+games:            30
+won:              25 / 30
+lost_by_score:    0 / 30
+lost_by_ammo:     5 / 30
+mean_score:       223.07
+mean_missiles:    36.50
+mean_hit_rate:    41.73
+mean_mines_hit:   0.67
+mean_ships_sunk:  4.13
+mean_spreads:     2.77
+mean_ammo_lost:   33.30
+mean_turns:       72.93
+score:            6692
+===

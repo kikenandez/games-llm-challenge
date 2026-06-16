@@ -1,0 +1,20 @@
+=== BATTLESHIP BENCHMARK RESULT ===
+model:            claude-haiku-4-5
+run:              v3
+seed:             42
+depth:            3
+rule:             v2
+games:            30
+won:              11 / 30
+lost_by_score:    1 / 30
+lost_by_ammo:     15 / 30
+mean_score:       147.13
+mean_missiles:    39.13
+mean_hit_rate:    27.88
+mean_mines_hit:   0.73
+mean_ships_sunk:  2.83
+mean_spreads:     0.00
+mean_ammo_lost:   32.30
+mean_turns:       77.80
+score:            4414
+===
